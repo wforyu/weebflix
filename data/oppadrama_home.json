@@ -1,6 +1,51 @@
 {
   "hero": [
     {
+      "title": "The Story Untold Episode 15",
+      "url": "http://212.86.121.175/the-story-untold-episode-15/",
+      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/The-Story-Untold-2026.jpg?resize=246,350",
+      "episode": "Ep 15",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "The Melody of Love Episode 16",
+      "url": "http://212.86.121.175/the-melody-of-love-episode-16/",
+      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/The-Melody-of-Love-2026.jpg?resize=246,350",
+      "episode": "Ep 16",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Iron Girls Season 3 Episode 2",
+      "url": "http://212.86.121.175/iron-girls-season-3-episode-2/",
+      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/11/Iron-Girls-Season-3-2026.jpg?resize=246,350",
+      "episode": "Ep 2",
+      "type": "TV Show",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Tougen Anki Season 2 Episode 10",
       "url": "http://212.86.121.175/tougen-anki-season-2-episode-10/",
       "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/10/Tougen-Anki-Season-2-2026.jpg?resize=246,350",
@@ -104,54 +149,54 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Movie CODA (2021) BluRay",
-      "url": "http://212.86.121.175/movie-coda-2021-bluray/",
-      "imageUrl": "http://i1.wp.com/212.86.121.175/wp-content/uploads/2026/12/CODA-2021.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "The Perfect Lie Episode 11",
-      "url": "http://212.86.121.175/the-perfect-lie-episode-11/",
-      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/10/The-Perfect-Lie-2026.jpg?resize=246,350",
-      "episode": "Ep 11",
-      "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Good Partner Season 2 Episode 5",
-      "url": "http://212.86.121.175/good-partner-season-2-episode-5/",
-      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/11/Good-Partner-Season-2-2026.jpg?resize=246,350",
-      "episode": "Ep 5",
-      "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "The Story Untold Episode 15",
+      "url": "http://212.86.121.175/the-story-untold-episode-15/",
+      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/The-Story-Untold-2026.jpg?resize=246,350",
+      "episode": "Ep 15",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "The Melody of Love Episode 16",
+      "url": "http://212.86.121.175/the-melody-of-love-episode-16/",
+      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/The-Melody-of-Love-2026.jpg?resize=246,350",
+      "episode": "Ep 16",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Iron Girls Season 3 Episode 2",
+      "url": "http://212.86.121.175/iron-girls-season-3-episode-2/",
+      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/11/Iron-Girls-Season-3-2026.jpg?resize=246,350",
+      "episode": "Ep 2",
+      "type": "TV Show",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "Tougen Anki Season 2 Episode 10",
       "url": "http://212.86.121.175/tougen-anki-season-2-episode-10/",
@@ -333,21 +378,6 @@
       "latestUpdate": ""
     },
     {
-      "title": "The Melody of Love Episode 14",
-      "url": "http://212.86.121.175/the-melody-of-love-episode-14/",
-      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/The-Melody-of-Love-2026.jpg?resize=246,350",
-      "episode": "Ep 14",
-      "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
       "title": "My Sibling’s Romance Season 2 Episode 4",
       "url": "http://212.86.121.175/my-siblings-romance-season-2-episode-4/",
       "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/11/My-Siblings-Romance-Season-2-2026.jpg?resize=246,350",
@@ -393,21 +423,6 @@
       "latestUpdate": ""
     },
     {
-      "title": "JoJo’s Bizarre Adventure Season 6 Episode 12",
-      "url": "http://212.86.121.175/jojos-bizarre-adventure-season-6-episode-12/",
-      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/03/JoJos-Bizarre-Adventure-Season-6-2026.jpg?resize=246,350",
-      "episode": "Ep 12",
-      "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
       "title": "Movie The Last Song You Left Behind (2026) BluRay",
       "url": "http://212.86.121.175/movie-the-last-song-you-left-behind-2026-bluray/",
       "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/12/The-Last-Song-You-Left-Behind-2026.jpg?resize=246,350",
@@ -426,21 +441,6 @@
       "title": "Movie The Gallerist (2026) WEBDL",
       "url": "http://212.86.121.175/movie-the-gallerist-2026-webdl/",
       "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/12/The-Gallerist-2026.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Movie Pressure (2026) BluRay",
-      "url": "http://212.86.121.175/movie-pressure-2026-bluray/",
-      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/06/Pressure-2026.jpg?resize=246,350",
       "episode": "Movie",
       "type": "Movie",
       "status": "",
@@ -1661,5 +1661,5 @@
       "latestUpdate": ""
     }
   ],
-  "timestamp": 1796450404941
+  "timestamp": 1796484554064
 }
