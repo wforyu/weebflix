@@ -1,6 +1,51 @@
 {
   "hero": [
     {
+      "title": "World Dice Tour Season 4 Episode 7",
+      "url": "http://212.86.121.175/world-dice-tour-season-4-episode-7/",
+      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/11/World-Dice-Tour-Season-4-2026.jpg?resize=246,350",
+      "episode": "Ep 7",
+      "type": "TV Show",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Squall Episode 8",
+      "url": "http://212.86.121.175/squall-episode-8/",
+      "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/10/Squall-2026.jpg?resize=246,350",
+      "episode": "Ep 8",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "FBI Season 9 Episode 3",
+      "url": "http://212.86.121.175/fbi-season-9-episode-3/",
+      "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/12/FBI-Season-9-2026.jpg?resize=246,350",
+      "episode": "Ep 3",
+      "type": "Drama",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Sword & Silence Episode 8",
       "url": "http://212.86.121.175/sword-silence-episode-8/",
       "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/11/Sword-Silence-2026.jpg?resize=246,350",
@@ -104,12 +149,29 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
+    }
+  ],
+  "latest": [
+    {
+      "title": "World Dice Tour Season 4 Episode 7",
+      "url": "http://212.86.121.175/world-dice-tour-season-4-episode-7/",
+      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/11/World-Dice-Tour-Season-4-2026.jpg?resize=246,350",
+      "episode": "Ep 7",
+      "type": "TV Show",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
     },
     {
-      "title": "Mission: Mompossible Episode 45",
-      "url": "http://212.86.121.175/mission-mompossible-episode-45/",
-      "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/10/Mission-Mompossible-2026.jpg?resize=246,350",
-      "episode": "Ep 45",
+      "title": "Squall Episode 8",
+      "url": "http://212.86.121.175/squall-episode-8/",
+      "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/10/Squall-2026.jpg?resize=246,350",
+      "episode": "Ep 8",
       "type": "Drama",
       "status": "",
       "score": "",
@@ -121,11 +183,11 @@
       "latestUpdate": ""
     },
     {
-      "title": "Movie Confinement (2026) WEBDL",
-      "url": "http://212.86.121.175/movie-confinement-2026-webdl/",
-      "imageUrl": "http://i3.wp.com/212.86.121.175/wp-content/uploads/2026/12/Confinement-2026.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
+      "title": "FBI Season 9 Episode 3",
+      "url": "http://212.86.121.175/fbi-season-9-episode-3/",
+      "imageUrl": "http://i2.wp.com/212.86.121.175/wp-content/uploads/2026/12/FBI-Season-9-2026.jpg?resize=246,350",
+      "episode": "Ep 3",
+      "type": "Drama",
       "status": "",
       "score": "",
       "studio": "",
@@ -135,23 +197,6 @@
       "genres": [],
       "latestUpdate": ""
     },
-    {
-      "title": "Movie Turbulence (2025) BluRay",
-      "url": "http://212.86.121.175/movie-turbulence-2025-bluray/",
-      "imageUrl": "http://i1.wp.com/212.86.121.175/wp-content/uploads/2025/12/Turbulence-2025.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    }
-  ],
-  "latest": [
     {
       "title": "Sword & Silence Episode 8",
       "url": "http://212.86.121.175/sword-silence-episode-8/",
@@ -398,51 +443,6 @@
       "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/10/Blue-Box-Season-2-2026.jpg?resize=246,350",
       "episode": "Ep 9",
       "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Aoashi Season 2 Episode 10",
-      "url": "http://212.86.121.175/aoashi-season-2-episode-10/",
-      "imageUrl": "http://i0.wp.com/212.86.121.175/wp-content/uploads/2026/10/Aoashi-Season-2-2026.jpg?resize=246,350",
-      "episode": "Ep 10",
-      "type": "Drama",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Movie Son Of (2026) WEBDL",
-      "url": "http://212.86.121.175/movie-son-of-2026-webdl/",
-      "imageUrl": "http://i1.wp.com/212.86.121.175/wp-content/uploads/2026/12/Son-Of-2026.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Movie Omega (2026) WEBDL",
-      "url": "http://212.86.121.175/movie-omega-2026-webdl/",
-      "imageUrl": "http://i1.wp.com/212.86.121.175/wp-content/uploads/2026/12/Omega-2026.jpg?resize=246,350",
-      "episode": "Movie",
-      "type": "Movie",
       "status": "",
       "score": "",
       "studio": "",
@@ -1661,5 +1661,5 @@
       "latestUpdate": ""
     }
   ],
-  "timestamp": 1796601289178
+  "timestamp": 1796624030614
 }
