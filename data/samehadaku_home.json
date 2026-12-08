@@ -1,6 +1,21 @@
 {
   "hero": [
     {
+      "title": "Kyouran Reijou Nia Liston",
+      "url": "https://v2.samehadaku.how/anime/kyouran-reijou-nia-liston/",
+      "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Screenshot-1036-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Psyren",
       "url": "https://v2.samehadaku.how/anime/psyren/",
       "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Psyren-Episode-7-300x169.jpg",
@@ -134,11 +149,13 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
+    }
+  ],
+  "latest": [
     {
-      "title": "Tank Chair",
-      "url": "https://v2.samehadaku.how/anime/tank-chair/",
-      "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-4-300x170.jpg",
+      "title": "Kyouran Reijou Nia Liston",
+      "url": "https://v2.samehadaku.how/anime/kyouran-reijou-nia-liston/",
+      "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Screenshot-1036-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -149,9 +166,7 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    }
-  ],
-  "latest": [
+    },
     {
       "title": "Psyren",
       "url": "https://v2.samehadaku.how/anime/psyren/",
@@ -366,21 +381,6 @@
       "title": "Kashita Maryoku",
       "url": "https://v2.samehadaku.how/anime/kashita-maryoku/",
       "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-5-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Magical★Explorer",
-      "url": "https://v2.samehadaku.how/anime/magical%e2%98%85explorer/",
-      "imageUrl": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-3-300x170.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1796692511713
+  "timestamp": 1796751573040
 }
