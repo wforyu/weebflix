@@ -1,6 +1,36 @@
 {
   "hero": [
     {
+      "title": "Sasaki to Pii-chan Season 2",
+      "url": "https://v1.samehadaku.si/anime/sasaki-to-pii-chan-season-2/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Sasaki-to-Pii-chan-Season-2-Episode-11-300x167.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Sekai Saikyou no Majo",
+      "url": "https://v1.samehadaku.si/anime/sekai-saikyou-no-majo/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-15-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
       "url": "https://v1.samehadaku.si/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-9-300x169.jpg",
@@ -119,39 +149,39 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "url": "https://v1.samehadaku.si/anime/shinja-zero-no-megami-sama-to-hajimeru-isekai-kouryaku/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-10-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "url": "https://v1.samehadaku.si/anime/dragon-ball-super-beerus/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-10-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "Sasaki to Pii-chan Season 2",
+      "url": "https://v1.samehadaku.si/anime/sasaki-to-pii-chan-season-2/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Sasaki-to-Pii-chan-Season-2-Episode-11-300x167.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Sekai Saikyou no Majo",
+      "url": "https://v1.samehadaku.si/anime/sekai-saikyou-no-majo/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-15-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
       "url": "https://v1.samehadaku.si/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/",
@@ -351,36 +381,6 @@
       "title": "Overgeared",
       "url": "https://v1.samehadaku.si/anime/overgeared/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-13-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Diamond no Ace Act II Season 2 Cour 2",
-      "url": "https://v1.samehadaku.si/anime/diamond-no-ace-act-ii-season-2-cour-2/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-7-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Ao Ashi S2",
-      "url": "https://v1.samehadaku.si/anime/ao-ashi-s2/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-12-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1797386047718
+  "timestamp": 1797439282475
 }
