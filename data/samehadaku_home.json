@@ -1,6 +1,21 @@
 {
   "hero": [
     {
+      "title": "Kusuriya no Hitorigoto Season 3",
+      "url": "https://v1.samehadaku.si/anime/kusuriya-no-hitorigoto-season-3/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-14-300x170.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
       "url": "https://v1.samehadaku.si/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-4-5-300x169.jpg",
@@ -134,11 +149,13 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
+    }
+  ],
+  "latest": [
     {
-      "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
-      "url": "https://v1.samehadaku.si/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-9-300x169.jpg",
+      "title": "Kusuriya no Hitorigoto Season 3",
+      "url": "https://v1.samehadaku.si/anime/kusuriya-no-hitorigoto-season-3/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-14-300x170.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -149,9 +166,7 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    }
-  ],
-  "latest": [
+    },
     {
       "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
       "url": "https://v1.samehadaku.si/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/",
@@ -366,21 +381,6 @@
       "title": "Tensei Goblin dakedo Shitsumon Aru?",
       "url": "https://v1.samehadaku.si/anime/tensei-goblin-dakedo-shitsumon-aru/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Tensei-Goblin-dakedo-Shitsumon-Aru-Episode-11-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Doumo, Suki na Hito ni Horegusuri wo Irai sareta Majo desu.",
-      "url": "https://v1.samehadaku.si/anime/doumo-suki-na-hito-ni-horegusuri-wo-irai-sareta-majo-desu/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Doumo-Suki-na-Hito-ni-Horegusuri-wo-Irai-sareta-Majo-desu.-Episode-11-1-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1797595106331
+  "timestamp": 1797615389821
 }
