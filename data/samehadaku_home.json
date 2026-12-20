@@ -1,6 +1,36 @@
 {
   "hero": [
     {
+      "title": "Kanata kara",
+      "url": "https://v1.samehadaku.si/anime/kanata-kara/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Kanata-kara-Episode-12-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Dragon Ball Super: Beerus",
+      "url": "https://v1.samehadaku.si/anime/dragon-ball-super-beerus/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-11-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Tank Chair",
       "url": "https://v1.samehadaku.si/anime/tank-chair/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-17-300x170.jpg",
@@ -119,39 +149,39 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Magical★Explorer",
-      "url": "https://v1.samehadaku.si/anime/magical%e2%98%85explorer/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-15-300x170.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "#Zombie Sagashitemasu",
-      "url": "https://v1.samehadaku.si/anime/zombie-sagashitemasu/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-11-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "Kanata kara",
+      "url": "https://v1.samehadaku.si/anime/kanata-kara/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Kanata-kara-Episode-12-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Dragon Ball Super: Beerus",
+      "url": "https://v1.samehadaku.si/anime/dragon-ball-super-beerus/",
+      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-11-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "Tank Chair",
       "url": "https://v1.samehadaku.si/anime/tank-chair/",
@@ -351,36 +381,6 @@
       "title": "Shuiro no Kamen",
       "url": "https://v1.samehadaku.si/anime/shuiro-no-kamen/",
       "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-17-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Tokyo Revengers S4",
-      "url": "https://v1.samehadaku.si/anime/tokyo-revengers-s4/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-6-2-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Hotaru no Yomeiri",
-      "url": "https://v1.samehadaku.si/anime/hotaru-no-yomeiri/",
-      "imageUrl": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-11-300x167.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1797785362303
+  "timestamp": 1797800695858
 }
