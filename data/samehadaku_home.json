@@ -1,6 +1,36 @@
 {
   "hero": [
     {
+      "title": "Tokyo Revengers S4",
+      "url": "https://samehadaku.casa/anime/tokyo-revengers-s4/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Hotaru no Yomeiri",
+      "url": "https://samehadaku.casa/anime/hotaru-no-yomeiri/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-12-END-300x168.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
       "url": "https://samehadaku.casa/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-20-300x169.jpg",
@@ -119,39 +149,39 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
-      "url": "https://samehadaku.casa/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-12-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Kyouran Reijou Nia Liston",
-      "url": "https://samehadaku.casa/anime/kyouran-reijou-nia-liston/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-19-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "Tokyo Revengers S4",
+      "url": "https://samehadaku.casa/anime/tokyo-revengers-s4/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Hotaru no Yomeiri",
+      "url": "https://samehadaku.casa/anime/hotaru-no-yomeiri/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-12-END-300x168.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
       "url": "https://samehadaku.casa/anime/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2/",
@@ -351,36 +381,6 @@
       "title": "Kanata kara",
       "url": "https://samehadaku.casa/anime/kanata-kara/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Kanata-kara-Episode-12-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Dragon Ball Super: Beerus",
-      "url": "https://samehadaku.casa/anime/dragon-ball-super-beerus/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-11-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Tank Chair",
-      "url": "https://samehadaku.casa/anime/tank-chair/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/web-1-17-300x170.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798203771773
+  "timestamp": 1798237709619
 }
