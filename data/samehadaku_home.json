@@ -1,6 +1,36 @@
 {
   "hero": [
     {
+      "title": "Mission: Yozakura Family Season 2 Part 2",
+      "url": "https://samehadaku.casa/anime/mission-yozakura-family-season-2-part-2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Ao no Hako Season 2",
+      "url": "https://samehadaku.casa/anime/ao-no-hako-season-2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "#Zombie Sagashitemasu",
       "url": "https://samehadaku.casa/anime/zombie-sagashitemasu/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END-300x169.jpg",
@@ -119,39 +149,39 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Shin Tennis no Oujisama: U-17 World Cup – Kesshou Member Ketteisen",
-      "url": "https://samehadaku.casa/anime/shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen-Episode-13-END-300x162.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Sasaki to Pii-chan Season 2",
-      "url": "https://samehadaku.casa/anime/sasaki-to-pii-chan-season-2/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Sasaki-to-Pii-chan-Season-2-Episode-12-END-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "Mission: Yozakura Family Season 2 Part 2",
+      "url": "https://samehadaku.casa/anime/mission-yozakura-family-season-2-part-2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Ao no Hako Season 2",
+      "url": "https://samehadaku.casa/anime/ao-no-hako-season-2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "#Zombie Sagashitemasu",
       "url": "https://samehadaku.casa/anime/zombie-sagashitemasu/",
@@ -351,36 +381,6 @@
       "title": "Chitose-kun wa Ramune Bin no Naka Cour 2",
       "url": "https://samehadaku.casa/anime/chitose-kun-wa-ramune-bin-no-naka-cour-2/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-12-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Kyouran Reijou Nia Liston",
-      "url": "https://samehadaku.casa/anime/kyouran-reijou-nia-liston/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-19-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Psyren",
-      "url": "https://samehadaku.casa/anime/psyren/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-9-300x167.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798345187809
+  "timestamp": 1798375199739
 }
