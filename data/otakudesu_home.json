@@ -1,6 +1,12 @@
 {
   "hero": [
     {
+      "title": "Spirit Circle",
+      "url": "https://otakudesu.host/anime/spirit-circle-sub-indo/",
+      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/12/161604.jpg",
+      "episode": "7"
+    },
+    {
       "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "url": "https://otakudesu.host/anime/shinja-zero-megami-hajimeru-isekai-kouryaku-sub-indo/",
       "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/10/159863.jpg",
@@ -53,15 +59,24 @@
       "url": "https://otakudesu.host/anime/toaru-anbu-item-sub-indo/",
       "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/10/159988.jpg",
       "episode": "11"
-    },
-    {
-      "title": "Tokyo Revengers Season 4",
-      "url": "https://otakudesu.host/anime/tokyo-revs-sanhen-sub-indo/",
-      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/10/159720.jpg",
-      "episode": "13"
     }
   ],
   "latest": [
+    {
+      "title": "Spirit Circle",
+      "url": "https://otakudesu.host/anime/spirit-circle-sub-indo/",
+      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/12/161604.jpg",
+      "episode": "7",
+      "type": "Minggu",
+      "status": "Ongoing",
+      "score": "28 Des",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": "28 Des"
+    },
     {
       "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "url": "https://otakudesu.host/anime/shinja-zero-megami-hajimeru-isekai-kouryaku-sub-indo/",
@@ -271,24 +286,24 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": "25 Des"
-    },
+    }
+  ],
+  "cat1": [
     {
-      "title": "Koori no Jouheki Season 2",
-      "url": "https://otakudesu.host/anime/koori-jouheki-s2-sub-indo/",
-      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/10/159754.jpg",
-      "episode": "13",
-      "type": "Kamis",
+      "title": "Spirit Circle",
+      "url": "https://otakudesu.host/anime/spirit-circle-sub-indo/",
+      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/12/161604.jpg",
+      "episode": "7",
+      "type": "Minggu",
       "status": "Ongoing",
-      "score": "24 Des",
+      "score": "Minggu",
       "studio": "",
       "season": "",
       "synopsis": "",
       "totalEpisodes": "",
       "genres": [],
-      "latestUpdate": "24 Des"
-    }
-  ],
-  "cat1": [
+      "latestUpdate": "28 Des"
+    },
     {
       "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
       "url": "https://otakudesu.host/anime/shinja-zero-megami-hajimeru-isekai-kouryaku-sub-indo/",
@@ -648,21 +663,6 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": "23 Des"
-    },
-    {
-      "title": "Kyouran Reijou Nia Liston",
-      "url": "https://otakudesu.host/anime/kyouran-reijou-liston-sub-indo/",
-      "imageUrl": "https://otakudesu.host/wp-content/uploads/2026/10/Kyouran-Reijou-Nia-Liston.jpg",
-      "episode": "12",
-      "type": "Selasa",
-      "status": "Ongoing",
-      "score": "Selasa",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": "22 Des"
     }
   ],
   "cat2": [
@@ -1044,5 +1044,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798408361393
+  "timestamp": 1798433279106
 }
