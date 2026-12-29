@@ -1,6 +1,21 @@
 {
   "hero": [
     {
+      "title": "Psyren",
+      "url": "https://samehadaku.casa/anime/psyren/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END-300x168.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Diamond no Ace Act II Season 2 Cour 2",
       "url": "https://samehadaku.casa/anime/diamond-no-ace-act-ii-season-2-cour-2/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-21-300x169.jpg",
@@ -134,11 +149,13 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
+    }
+  ],
+  "latest": [
     {
-      "title": "Spirit Circle",
-      "url": "https://samehadaku.casa/anime/spirit-circle/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Screenshot-2026-12-27-200605-300x164.png",
+      "title": "Psyren",
+      "url": "https://samehadaku.casa/anime/psyren/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END-300x168.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -149,9 +166,7 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    }
-  ],
-  "latest": [
+    },
     {
       "title": "Diamond no Ace Act II Season 2 Cour 2",
       "url": "https://samehadaku.casa/anime/diamond-no-ace-act-ii-season-2-cour-2/",
@@ -366,21 +381,6 @@
       "title": "Shuiro no Kamen",
       "url": "https://samehadaku.casa/anime/shuiro-no-kamen/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-4-8-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Tokyo Revengers S4",
-      "url": "https://samehadaku.casa/anime/tokyo-revengers-s4/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798472099334
+  "timestamp": 1798507724594
 }
