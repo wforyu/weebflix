@@ -1,6 +1,36 @@
 {
   "hero": [
     {
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
+      "url": "https://samehadaku.casa/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1-300x170.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Tantei wa Mou, Shindeiru S2",
+      "url": "https://samehadaku.casa/anime/tantei-wa-mou-shindeiru-s2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-22-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Monster Strike: Mera×Death",
       "url": "https://samehadaku.casa/anime/monster-strike-meraxdeath/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-14-300x169.jpg",
@@ -119,39 +149,39 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
-    {
-      "title": "Spirit Circle",
-      "url": "https://samehadaku.casa/anime/spirit-circle/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-4-copy-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Spirit Circle",
-      "url": "https://samehadaku.casa/anime/spirit-circle/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-3-copy-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
     }
   ],
   "latest": [
+    {
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
+      "url": "https://samehadaku.casa/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1-300x170.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
+      "title": "Tantei wa Mou, Shindeiru S2",
+      "url": "https://samehadaku.casa/anime/tantei-wa-mou-shindeiru-s2/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/image-22-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
     {
       "title": "Monster Strike: Mera×Death",
       "url": "https://samehadaku.casa/anime/monster-strike-meraxdeath/",
@@ -351,36 +381,6 @@
       "title": "Ao no Hako Season 2",
       "url": "https://samehadaku.casa/anime/ao-no-hako-season-2/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "#Zombie Sagashitemasu",
-      "url": "https://samehadaku.casa/anime/zombie-sagashitemasu/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Black Clover Season 2",
-      "url": "https://samehadaku.casa/anime/black-clover-season-2/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-13-END-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798638002102
+  "timestamp": 1798672550919
 }
