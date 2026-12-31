@@ -1,6 +1,21 @@
 {
   "hero": [
     {
+      "title": "Sudachi no Maoujou",
+      "url": "https://samehadaku.casa/anime/sudachi-no-maoujou/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2027/01/Sudachi-no-Maoujou-Episode-1-300x169.jpg",
+      "episode": "",
+      "type": "",
+      "status": "",
+      "score": "",
+      "studio": "",
+      "season": "",
+      "synopsis": "",
+      "totalEpisodes": "",
+      "genres": [],
+      "latestUpdate": ""
+    },
+    {
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
       "url": "https://samehadaku.casa/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1-300x170.jpg",
@@ -134,11 +149,13 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    },
+    }
+  ],
+  "latest": [
     {
-      "title": "Spirit Circle",
-      "url": "https://samehadaku.casa/anime/spirit-circle/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-6-copy-300x169.jpg",
+      "title": "Sudachi no Maoujou",
+      "url": "https://samehadaku.casa/anime/sudachi-no-maoujou/",
+      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2027/01/Sudachi-no-Maoujou-Episode-1-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -149,9 +166,7 @@
       "totalEpisodes": "",
       "genres": [],
       "latestUpdate": ""
-    }
-  ],
-  "latest": [
+    },
     {
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
       "url": "https://samehadaku.casa/anime/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf/",
@@ -366,21 +381,6 @@
       "title": "Mission: Yozakura Family Season 2 Part 2",
       "url": "https://samehadaku.casa/anime/mission-yozakura-family-season-2-part-2/",
       "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END-300x169.jpg",
-      "episode": "",
-      "type": "",
-      "status": "",
-      "score": "",
-      "studio": "",
-      "season": "",
-      "synopsis": "",
-      "totalEpisodes": "",
-      "genres": [],
-      "latestUpdate": ""
-    },
-    {
-      "title": "Ao no Hako Season 2",
-      "url": "https://samehadaku.casa/anime/ao-no-hako-season-2/",
-      "imageUrl": "https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END-300x169.jpg",
       "episode": "",
       "type": "",
       "status": "",
@@ -1299,5 +1299,5 @@
   ],
   "cat3": [],
   "cat4": [],
-  "timestamp": 1798725205476
+  "timestamp": 1798758561187
 }
